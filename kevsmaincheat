@@ -1,0 +1,308 @@
+local That = Instance.new("ScreenGui")
+local ImageButton = Instance.new("ImageButton")
+local UICorner = Instance.new("UICorner")
+local UIAspectRatioConstraint = Instance.new("UIAspectRatioConstraint")
+local Frame = Instance.new("Frame")
+local Frame_2 = Instance.new("Frame")
+local Reason = Instance.new("TextBox")
+local UICorner_2 = Instance.new("UICorner")
+local Input = Instance.new("TextBox")
+local UICorner_3 = Instance.new("UICorner")
+local Button = Instance.new("TextButton")
+local UICorner_4 = Instance.new("UICorner")
+local Frame_3 = Instance.new("Frame")
+local UICorner_5 = Instance.new("UICorner")
+local Button_2 = Instance.new("TextButton")
+local UICorner_6 = Instance.new("UICorner")
+local ImageLabel = Instance.new("ImageLabel")
+local Spam = Instance.new("TextButton")
+local UICorner_7 = Instance.new("UICorner")
+local Spam_2 = Instance.new("TextButton")
+local UICorner_8 = Instance.new("UICorner")
+local Spam_3 = Instance.new("TextButton")
+local UICorner_9 = Instance.new("UICorner")
+local Spam_4 = Instance.new("TextButton")
+local UICorner_10 = Instance.new("UICorner")
+local Script = Instance.new("TextButton")
+local UICorner_11 = Instance.new("UICorner")
+local TextLabel = Instance.new("TextLabel")
+local DeleteButton = Instance.new("TextButton")
+local UICorner_12 = Instance.new("UICorner")
+local Spam_5 = Instance.new("TextButton")
+local UICorner_13 = Instance.new("UICorner")
+local Spam_6 = Instance.new("TextButton")
+local UICorner_14 = Instance.new("UICorner")
+local Spam_7 = Instance.new("TextButton")
+local UICorner_15 = Instance.new("UICorner")
+
+--Properties:
+
+That.Name = "That"
+That.Parent = game.StarterGui["5hDdr"]
+That.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+ImageButton.Parent = That
+ImageButton.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageButton.BorderSizePixel = 0
+ImageButton.Position = UDim2.new(0.749121666, 0, 0.298219651, 0)
+ImageButton.Size = UDim2.new(0, 50, 0, 50)
+ImageButton.Image = "rbxassetid://88406127944695"
+
+UICorner.Parent = ImageButton
+
+UIAspectRatioConstraint.Parent = That
+
+Frame.Parent = That
+Frame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame.BackgroundTransparency = 1.000
+Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0.261762381, 0, 0.407270104, 0)
+Frame.Size = UDim2.new(0, 83, 0, 90)
+Frame.Visible = false
+
+Frame_2.Parent = Frame
+Frame_2.Active = true
+Frame_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Frame_2.BackgroundTransparency = 1.000
+Frame_2.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Frame_2.Position = UDim2.new(-2.80428314, 0, -1.53253984, 0)
+Frame_2.Size = UDim2.new(0, 239, 0, 157)
+
+Reason.Name = "Reason"
+Reason.Parent = Frame_2
+Reason.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Reason.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Reason.Position = UDim2.new(2.07892942, 0, 1.39598441, 0)
+Reason.Size = UDim2.new(0, 117, 0, 26)
+Reason.Font = Enum.Font.SourceSans
+Reason.PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
+Reason.PlaceholderText = "Reason"
+Reason.Text = ""
+Reason.TextColor3 = Color3.fromRGB(255, 255, 255)
+Reason.TextScaled = true
+Reason.TextSize = 14.000
+Reason.TextWrapped = true
+
+UICorner_2.Parent = Reason
+
+Input.Name = "Input"
+Input.Parent = Frame_2
+Input.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Input.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Input.Position = UDim2.new(2.59357429, 0, 1.40235388, 0)
+Input.Size = UDim2.new(0, 116, 0, 25)
+Input.Font = Enum.Font.SourceSans
+Input.PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
+Input.PlaceholderText = "Username"
+Input.Text = ""
+Input.TextColor3 = Color3.fromRGB(255, 255, 255)
+Input.TextScaled = true
+Input.TextSize = 14.000
+Input.TextWrapped = true
+
+UICorner_3.Parent = Input
+
+Button.Name = "Button"
+Button.Parent = Frame_2
+Button.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Button.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Button.Position = UDim2.new(1.55602455, 0, 1.38324559, 0)
+Button.Size = UDim2.new(0, 116, 0, 30)
+Button.Font = Enum.Font.Creepster
+Button.Text = "Kick"
+Button.TextColor3 = Color3.fromRGB(255, 255, 255)
+Button.TextScaled = true
+Button.TextSize = 14.000
+Button.TextWrapped = true
+
+UICorner_4.Parent = Button
+
+Frame_3.Parent = Frame_2
+Frame_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Frame_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame_3.BorderSizePixel = 0
+Frame_3.Position = UDim2.new(3.17470908, 0, 1.12738812, 0)
+Frame_3.Size = UDim2.new(0, 80, 0, 28)
+
+UICorner_5.Parent = Frame_3
+
+Button_2.Name = "Button"
+Button_2.Parent = Frame_2
+Button_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Button_2.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Button_2.Position = UDim2.new(1.02464378, 0, 1.39598441, 0)
+Button_2.Size = UDim2.new(0, 116, 0, 30)
+Button_2.Font = Enum.Font.Creepster
+Button_2.Text = "Ban from server"
+Button_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Button_2.TextScaled = true
+Button_2.TextSize = 14.000
+Button_2.TextWrapped = true
+
+UICorner_6.Parent = Button_2
+
+ImageLabel.Parent = Frame
+ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Position = UDim2.new(6.43373489, 0, 0.721881807, 0)
+ImageLabel.Size = UDim2.new(0, 65, 0, 43)
+ImageLabel.Image = "rbxassetid://107522788096657"
+
+Spam.Name = "Spam"
+Spam.Parent = Frame
+Spam.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Spam.BorderColor3 = Color3.fromRGB(255, 255, 255)
+Spam.Position = UDim2.new(0.157935813, 0, 1.63899338, -32)
+Spam.Size = UDim2.new(0, 117, 0, 30)
+Spam.Font = Enum.Font.Creepster
+Spam.Text = "SET SKY"
+Spam.TextColor3 = Color3.fromRGB(255, 255, 255)
+Spam.TextScaled = true
+Spam.TextStrokeColor3 = Color3.fromRGB(0, 255, 0)
+Spam.TextWrapped = true
+
+UICorner_7.Parent = Spam
+
+Spam_2.Name = "Spam"
+Spam_2.Parent = Frame
+Spam_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Spam_2.BorderColor3 = Color3.fromRGB(255, 255, 255)
+Spam_2.Position = UDim2.new(1.66395986, 0, 1.62795615, -32)
+Spam_2.Size = UDim2.new(0, 117, 0, 30)
+Spam_2.Font = Enum.Font.Creepster
+Spam_2.Text = "BRING ALL"
+Spam_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Spam_2.TextScaled = true
+Spam_2.TextStrokeColor3 = Color3.fromRGB(0, 255, 0)
+Spam_2.TextWrapped = true
+
+UICorner_8.Parent = Spam_2
+
+Spam_3.Name = "Spam"
+Spam_3.Parent = Frame
+Spam_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Spam_3.BorderColor3 = Color3.fromRGB(255, 255, 255)
+Spam_3.Position = UDim2.new(3.18203282, 0, 1.61803246, -32)
+Spam_3.Size = UDim2.new(0, 117, 0, 30)
+Spam_3.Font = Enum.Font.Creepster
+Spam_3.Text = "Spam"
+Spam_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+Spam_3.TextScaled = true
+Spam_3.TextStrokeColor3 = Color3.fromRGB(0, 255, 0)
+Spam_3.TextWrapped = true
+
+UICorner_9.Parent = Spam_3
+
+Spam_4.Name = "Spam"
+Spam_4.Parent = Frame
+Spam_4.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Spam_4.BorderColor3 = Color3.fromRGB(255, 255, 255)
+Spam_4.Position = UDim2.new(4.67600822, 0, 1.62795544, -32)
+Spam_4.Size = UDim2.new(0, 117, 0, 29)
+Spam_4.Font = Enum.Font.Creepster
+Spam_4.Text = "KICK ALL"
+Spam_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+Spam_4.TextScaled = true
+Spam_4.TextStrokeColor3 = Color3.fromRGB(0, 255, 0)
+Spam_4.TextWrapped = true
+
+UICorner_10.Parent = Spam_4
+
+Script.Name = "Script"
+Script.Parent = Frame
+Script.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Script.BorderColor3 = Color3.fromRGB(255, 255, 255)
+Script.Position = UDim2.new(6.2063446, 0, 1.61152136, -32)
+Script.Size = UDim2.new(0, 117, 0, 30)
+Script.Font = Enum.Font.Creepster
+Script.Text = "KILL ALL"
+Script.TextColor3 = Color3.fromRGB(255, 255, 255)
+Script.TextScaled = true
+Script.TextStrokeColor3 = Color3.fromRGB(0, 255, 0)
+Script.TextWrapped = true
+
+UICorner_11.Parent = Script
+
+TextLabel.Parent = Frame
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(6.33734941, 0, 0.51111114, 0)
+TextLabel.Size = UDim2.new(0, 80, 0, 17)
+TextLabel.Font = Enum.Font.Creepster
+TextLabel.Text = "MAIN-CHEAT"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14.000
+TextLabel.TextWrapped = true
+
+DeleteButton.Name = "DeleteButton"
+DeleteButton.Parent = Frame
+DeleteButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+DeleteButton.BorderColor3 = Color3.fromRGB(255, 255, 255)
+DeleteButton.Position = UDim2.new(4.6639595, 0, 0.913788497, -32)
+DeleteButton.Size = UDim2.new(0, 117, 0, 25)
+DeleteButton.Font = Enum.Font.Creepster
+DeleteButton.Text = "MAP"
+DeleteButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+DeleteButton.TextScaled = true
+DeleteButton.TextStrokeColor3 = Color3.fromRGB(0, 255, 0)
+DeleteButton.TextWrapped = true
+
+UICorner_12.Parent = DeleteButton
+
+Spam_5.Name = "Spam"
+Spam_5.Parent = Frame
+Spam_5.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Spam_5.BorderColor3 = Color3.fromRGB(255, 255, 255)
+Spam_5.Position = UDim2.new(1.67600775, 0, 0.902677417, -32)
+Spam_5.Size = UDim2.new(0, 117, 0, 24)
+Spam_5.Font = Enum.Font.Creepster
+Spam_5.Text = "RAIN"
+Spam_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+Spam_5.TextScaled = true
+Spam_5.TextStrokeColor3 = Color3.fromRGB(0, 255, 0)
+Spam_5.TextWrapped = true
+
+UICorner_13.Parent = Spam_5
+
+Spam_6.Name = "Spam"
+Spam_6.Parent = Frame
+Spam_6.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Spam_6.BorderColor3 = Color3.fromRGB(255, 255, 255)
+Spam_6.Position = UDim2.new(3.17874193, 0, 0.912666857, -32)
+Spam_6.Size = UDim2.new(0, 117, 0, 25)
+Spam_6.Font = Enum.Font.Creepster
+Spam_6.Text = "VIRUS"
+Spam_6.TextColor3 = Color3.fromRGB(255, 255, 255)
+Spam_6.TextScaled = true
+Spam_6.TextStrokeColor3 = Color3.fromRGB(0, 255, 0)
+Spam_6.TextWrapped = true
+printhi.Mousebutton1down:connect(function()
+	print("hi")
+end)
+
+UICorner_14.Parent = Spam_6
+
+Spam_7.Name = "Spam"
+Spam_7.Parent = Frame
+Spam_7.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Spam_7.BorderColor3 = Color3.fromRGB(255, 255, 255)
+Spam_7.Position = UDim2.new(0.145887628, 0, 0.924899638, -32)
+Spam_7.Size = UDim2.new(0, 117, 0, 24)
+Spam_7.Font = Enum.Font.Creepster
+Spam_7.Text = "JAIL ALL"
+Spam_7.TextColor3 = Color3.fromRGB(255, 255, 255)
+Spam_7.TextScaled = true
+Spam_7.TextStrokeColor3 = Color3.fromRGB(0, 255, 0)
+Spam_7.TextWrapped = true
+
+UICorner_15.Parent = Spam_7
+
+printhi.Mousebutton1down:connect(function()
+	loadstring(game:HttpGet("https://github.com/johnkevinmollasgo73-jpg/kamscript1/commits/main/"))()
+end)
